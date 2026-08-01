@@ -15,6 +15,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0142-linked-list-cycle-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
+## Array
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
