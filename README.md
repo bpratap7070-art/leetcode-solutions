@@ -17,13 +17,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0142-linked-list-cycle-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0876-middle-of-the-linked-list](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Array
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
