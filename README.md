@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0202-happy-number) |
 ## Linked List
 |  |
 | ------- |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0142-linked-list-cycle-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0876-middle-of-the-linked-list](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Array
@@ -36,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
