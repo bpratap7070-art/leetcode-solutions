@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0018-4sum) |
+| [0035-search-insert-position](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0704-binary-search) |
 ## Bit Manipulation
