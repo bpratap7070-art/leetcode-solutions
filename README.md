@@ -49,10 +49,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Math
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0202-happy-number) |
+| [0672-bulb-switcher-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -71,4 +73,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0018-4sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
