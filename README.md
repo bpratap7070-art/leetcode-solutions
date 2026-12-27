@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0202-happy-number) |
 | [0672-bulb-switcher-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -81,4 +82,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/bpratap7070-art/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
